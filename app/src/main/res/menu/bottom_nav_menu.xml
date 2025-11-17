@@ -1,0 +1,18 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/navigation_home"
+        android:icon="@drawable/ic_home"
+        android:title="Home" />
+    <item
+        android:id="@+id/navigation_guia"
+        android:icon="@drawable/ic_guia"
+        android:title="Guía" />
+    <item
+        android:id="@+id/navigation_registrar"
+        android:icon="@drawable/ic_guardado"
+        android:title="Registrar" />
+    <item
+        android:id="@+id/navigation_profile"
+        android:icon="@drawable/ic_profile"
+        android:title="Perfil" />
+</menu>

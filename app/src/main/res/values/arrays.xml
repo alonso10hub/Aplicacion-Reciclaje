@@ -1,0 +1,10 @@
+<resources>
+    <string-array name="tipos_de_residuos">
+        <item>Plástico</item>
+        <item>Vidrio</item>
+        <item>Papel</item>
+        <item>Electrónicos</item>
+        <item>Ropa</item>
+        <item>Pilas</item>
+    </string-array>
+</resources>
